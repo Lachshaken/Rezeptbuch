@@ -75,7 +75,7 @@ const RECIPES = [
     title: "Hühnersuppe",
     category: "Hauptgerichte",
     badge: "Meat",
-    image: "images/Hühnersuppe.jpeg",
+    image: "images/Huehnersuppe.jpeg",
     time: "90 Min",
     portions: "4 Portionen",
     ingredients: [
