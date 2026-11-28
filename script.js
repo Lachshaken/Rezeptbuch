@@ -37,9 +37,49 @@ const RECIPES = [
     badge: "Veggi",
     image: "images/Glasnudelsalat.jpeg",
     time: "20 Min",
-    portions: "3 Portione",
+    portions: "3 Portionen",
     ingredients: [
       "xg Glasnudeln",
+      "xg xxx"
+    ],
+    steps: [
+      "xxx.",
+      "xxx.",
+      "xxx.",
+      "xxx.",
+      "xxx.",
+      "xxx.",
+    ]
+  },
+  {
+    title: "Flambierte Garnelen",
+    category: "Beilagen",
+    badge: "Fisch",
+    image: "images/Garnelen.jpeg",
+    time: "45 Min",
+    portions: "2 Portionen",
+    ingredients: [
+      "xg xxx",
+      "xg xxx"
+    ],
+    steps: [
+      "xxx.",
+      "xxx.",
+      "xxx.",
+      "xxx.",
+      "xxx.",
+      "xxx.",
+    ]
+  },
+  {
+    title: "Hühnersuppe",
+    category: "Hauptgerichte",
+    badge: "Meat",
+    image: "images/Hühnersuppe.jpeg",
+    time: "90 Min",
+    portions: "4 Portionen",
+    ingredients: [
+      "xg xxx",
       "xg xxx"
     ],
     steps: [
