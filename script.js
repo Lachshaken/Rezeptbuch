@@ -52,26 +52,6 @@ const RECIPES = [
     ]
   },
   {
-    title: "Flambierte Garnelen",
-    category: "Beilagen",
-    badge: "Fisch",
-    image: "images/Garnelen.jpeg",
-    time: "45 Min",
-    portions: "2 Portionen",
-    ingredients: [
-      "xg xxx",
-      "xg xxx"
-    ],
-    steps: [
-      "xxx.",
-      "xxx.",
-      "xxx.",
-      "xxx.",
-      "xxx.",
-      "xxx.",
-    ]
-  },
-  {
     title: "Hühnersuppe",
     category: "Hauptgerichte",
     badge: "Meat",
