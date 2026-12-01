@@ -412,58 +412,6 @@ const RECIPES = [
        "Zucchini aus dem Ofen nehmen, mit einer Gabel zerdrücken, weiße Bohnen inklusive Bohnenwasser und dem Nuss-Mix hinzugeben und servieren.",
        "Brot mit etwas Öl anbraten oder Toasten und mit der Zucchini-Bohnen Bowl servieren.",
     ]
-  },
-   {
-    title: "Salsiccia-Kohl-Suppe",
-    category: "Suppen",
-    badge: "Meat",
-    image: "images/Kohlsuppe.jpeg",
-    time: "70 Min",
-    portions: "6 Portionen",
-    ingredients: [
-      "5 Salsiccia Würstchen",
-      "1/2 Kohl",
-      "1 Zwiebel",
-      "1-2 Paprika",
-      "100g Spinat",
-      "2 Zehen Knoblauch",
-      "1l Brühe",
-      "getrocknete Thomaten",
-      "150ml Kochsahne",
-      "Parmesan",
-      "Öl",
-      "Thymian",
-      "Salz",
-      "Pfeffer"
-    ],
-    steps: [
-      "Salsiccia von der Haut trennen, Zwiebeln und Paprika würfeln, Knoblauch abziehen.",
-       "Salsiccia in einem großen Topf in Öl scharf anbraten, danach Zwiebeln, Paprika, etwas getrocknete Tomate und gepressten Knoblauch hinzugeben und anschwitzen. Währenddessen Kohl in Vierecke schneiden.",
-       "Im Anschluss Kohl und Brühe hinzugeben und ca, 30 Minuten kochen lassen.",
-       "Kochsahne hinzugeben und mit Thymian, Salz und Pfeffer abschmecken.",
-       "Auf Teller geben und mit Parmesan toppen.",
-    ]
-  },
-  {
-    title: "Pasta mit Miesmuscheln",
-    category: "Hauptgerichte",
-    badge: "Fisch",
-    image: "images/miesmuschelpasta.jpeg",
-    time: "30 Min",
-    portions: "2 Portionen",
-    ingredients: [
-      "350g Spaghetti",
-      "400g Miesmuscheln (tiefgefrohren)",
-      "Weiswein",
-      "Petersilie",
-      "Salz",
-      "Parmesan"
-    ],
-    steps: [
-      "Spaghetti nach Anleitung kochen.",
-      "Bereits offene Miesmuscheln aussortieren. In einer Pfanne etwas Öl stark erhitzen und erst dann die Miesmuscheln in die Pfanne geben und mit geschlossenem Deckel ca. 2 Minunten braten. Danach mit etwas Weiswein ablöschen, geschnittene Petersilie hinzufügen und weitere 2 Minuten braten, bis sich die Muscheln öffnen.",
-      "Flüssigkeit aus der Pfanne gießen, Muscheln auf Nudeln verteilen, etwas Öl und Parmesan hinzufügen."
-    ]
   }
 ];
 
