@@ -72,7 +72,7 @@ const RECIPES = [
     ]
   },
      {
-    title: "Omlett",
+    title: "Omlett mit karamelisierten Zwiebeln",
     category: "Frühstück",
     badge: "Veggi",
     image: "images/Omlett.jpeg",
