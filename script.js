@@ -32,6 +32,41 @@ const CATEGORIES = [
 
 const RECIPES = [
   {
+    title: "Weiße Bohnen-Tomaten Pfanne mit Auberginen",
+    category: "Hauptgerichte",
+    badge: "High Protein",
+    image: "images/Bohnen_Aubergine.jpeg",
+    time: "35 Min",
+    portions: "2 Portionen",
+    ingredients: [
+      "2 Tomaten",
+      "getrocknete Tomaten",
+      "250g weiße Bohnen",
+      "1 Lauchzwiebel",
+      "1 Aubergine",
+      "Spinat",
+      "1 Knoblauchzehe",
+      "Honig",
+      "Sojasauce",
+      "Tomatenmark",
+      "Sahne oder Joghurt",
+      "Pfeffer",
+      "Salz",
+      "Brot",
+      "Öl",
+      "Parmesan",
+      "optional: Veggi Geschnezeltes"  
+    ],
+    steps: [
+      "Aubergine in Würfel schneiden, mit Honig, Sojasauce, etwas Öl, Pfeffer und Salz vermischen. Zusammen mit der geschälten Knoblauchzehe im Ofen rösten.",
+      "Währenddessen Tomaten und Lauchzwiebeln klein schneiden und mit etwas Öl in der Pfanne anbraten, bis die Tomaten zergehen. Getrocknete Tomaten schneiden und hinzugeben und mit etwas Tomatenmark verfeinern.",
+      "Weiße Bohnen abgießen und nach etwas Zeit in die Pfanne geben. Joghurt oder Sahne verwenden, um Mischung cremig zu machen. Knoblauch aus dem Ofen mit in die Pfanne pressen.",
+      "Frischen Spinat für die letzten Minuten hinzugeben bis er zerfällt und noch einmal kräftig salzen und pfeffern.",
+      "Auf Tellern anrichten, mit Aubergine und etwas Parmesan toppen und dazu eine Scheibe Brot reichen.",
+      "Wahlweiße noch vegetarisches Geschnezeltes anbraten und untermischen.",
+    ]
+  },  
+   {
     title: "Glasnudelsalat",
     category: "Hauptgerichte",
     badge: "Veggi",
