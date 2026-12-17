@@ -31,7 +31,34 @@ const CATEGORIES = [
 ];
 
 const RECIPES = [
-  {
+ {
+    title: "weihnachtliches Handbrot",
+    category: "Hauptgerichte",
+    badge: "Quick",
+    image: "images/Handbrot.jpeg",
+    time: "20 Min",
+    portions: "4 Portionen",
+    ingredients: [
+      "1 fertiger Pizzateig",
+      "geriebener Mozzarrella",
+      "(veggi) Speckwürfel",
+      "1 kleine Dose Mais",
+      "1 Lauchzwiebel",
+      "1 Becher saure Sahne",
+      "Knoblauchpulver",
+      "Pfeffer",
+      "Salz"
+    ],
+    steps: [
+      "Ofen auf 200 C Ober- und Unterhitze vorheizen. Pizzateig auf einem Blech ausbreiten.",
+      "In der Mitte des Teigs horizontal Mozzarella, veggi Speckwürfel und Mais verteilen. Beide kurzen Seiten leicht einklappen, dann eine der langen Seiten auf die bereits platzierten Zusaten legen.",
+      "Erneut Mozzarella, veggi Speckwürfel und Mais auf der nun zugeklappten Mitte verteilen und anschließend mit der zweiten langen Seite schließen. Wenn fertig, Rolle in 4-5 einzelne Teile leicht eindrücken mit, um die Stücke abzugrenzen. Jedes Stück oben mit einem diagonalen Schnitt anschneiden.",
+      "Handbrot ca. 20-25 Minuten im Ofen backen.",
+      "In der Zwischenzeit Saure Sahne mit Knoblauch, Pfeffer und Salz vermengen. Lauch in Ringe schneiden.",
+      "Fertiges Handbrot mit saurer Sahne und Lauchzwiebeln toppen.",
+    ]
+  },  
+   {
     title: "Weiße Bohnen-Tomaten Pfanne mit Auberginen",
     category: "Hauptgerichte",
     badge: "High Protein",
