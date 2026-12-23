@@ -32,6 +32,53 @@ const CATEGORIES = [
 
 const RECIPES = [
  {
+    title: "Fondant-Kartoffeln",
+    category: "Beilagen",
+    badge: "Veggi",
+    image: "images/Kartoffeln.jpeg",
+    time: "30 Min",
+    portions: "5 Portionen",
+    ingredients: [
+      "10 große Kartoffeln",
+      "100g Butter",
+      "300ml (Rinder-)Brühe",
+      "5 Zweige Thymian",
+      "etwas Öl",
+      "Schuss Sojasoße",
+      "Schnittlauch",
+      "Pfeffer",
+      "Salz"
+    ],
+    steps: [
+      "Kartoffeln an zwei gegenüberliegenden Seiten glatt schneiden, restliche Seiten schälen für die besondere Form. Im Anschluss in etwas Öl anbraten, bis sie von beiden Seiten gebäunt sind.",
+      "Im Anschluss Butter in die Pfanne geben und darin weiter braten. Thymian hinzugeben und mit der Brühe aufgießen. Mit einem Schuss Sojasoße verfeinern und mit Deckel weiter köcheln lassen, bis die Kartoffeln weich sind.",
+      "Nach der Garzeit anrichten und mit geschnittenem Schnittlauch garnieren. Die Brühe noch etwas eindicken lassen und zu den Kartoffeln servieren.",
+    ]
+  },  
+   {
+    title: "eingelegte Oliven",
+    category: "Beilagen",
+    badge: "Quick",
+    image: "images/eingelegte_Oliven.jpeg",
+    time: "10 Min",
+    portions: "6 Portionen",
+    ingredients: [
+      "1 Glas kalamata Oliven",
+      "1 Glas grüne Oliven",
+      "Zitronensaft",
+      "frischer Rosmarin",
+      "frischer Thymian",
+      "1 Knoblauchzehe",
+      "50 ml Olivenöl",
+      "Chiliflocken",
+      "Pfeffer",
+      "Salz"
+    ],
+    steps: [
+      "Oliven mit dem Öl in ein gefäß geben und alle anderen Zutaten hinzufügen.",
+    ]
+  },  
+   {
     title: "weihnachtliches Handbrot",
     category: "Hauptgerichte",
     badge: "Quick",
