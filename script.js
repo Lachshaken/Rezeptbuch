@@ -231,15 +231,22 @@ const RECIPES = [
     time: "15 Min",
     portions: "5 Portionen",
     ingredients: [
-      "Feta",
-      "Joghurt",
+      "400g Feta",
+      "6 EL griechischer Joghurt",
+      "2 EL Frischkäse",
+      "etwas Zitronensaft",
+      "4 EL Olivenöl",
       "Pistazien",
       "1 Zehe Knoblauch",
       "Salz",
-      "Pfeffer"
+      "Pfeffer",
+      "Oregano",
+      "Chiliflocken"
     ],
     steps: [
-      "Diana's Rezept fehlt noch.",
+      "Feta zerbröseln und mit Joghurt, Frischkäse, spritzer Zitronensaft, Olivenöl und Knoblauch im Mixer cremig rühren. Eventuell mit etwas Wasser nachhelfen.",
+      "Masse in eine Schüssel geben und mit Salz, Pfeffer und Oregano abschmecken.",
+      "Pistazien zerhacken und in einer Pfanne ohne Zugabe von Öl anbraten. Im Anschluss zum garnieren auf die fertige Fetacreme geben und ggf. noch ein paar Chiliflocken hinzufügen."
     ]
   },
      {
