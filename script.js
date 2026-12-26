@@ -32,50 +32,59 @@ const CATEGORIES = [
 
 const RECIPES = [
  {
-    title: "Fondant-Kartoffeln",
+    title: "Geröstete Möhren mit Granatapfel",
     category: "Beilagen",
     badge: "Veggi",
-    image: "images/Kartoffeln.jpeg",
+    image: "images/Moehren.jpeg",
     time: "30 Min",
-    portions: "5 Portionen",
+    portions: "6 Portionen",
     ingredients: [
-      "10 große Kartoffeln",
-      "100g Butter",
-      "300ml (Rinder-)Brühe",
-      "5 Zweige Thymian",
-      "etwas Öl",
-      "Schuss Sojasoße",
-      "Schnittlauch",
-      "Pfeffer",
+      "1kg (kleine, junge) Möhren",
+      "3 TL Honig",
+      "20g Butter",
+      "1 EL Olivenöl",
+      "Korianderblätter",
+      "60g Granatapfelkerne",
+      "2 TL Zitronensaft",
+      "2 EL Harissapaste (wenn spicy gewünscht)",
       "Salz"
     ],
     steps: [
-      "Kartoffeln an zwei gegenüberliegenden Seiten glatt schneiden, restliche Seiten schälen für die besondere Form. Im Anschluss in etwas Öl anbraten, bis sie von beiden Seiten gebäunt sind.",
-      "Im Anschluss Butter in die Pfanne geben und darin weiter braten. Thymian hinzugeben und mit der Brühe aufgießen. Mit einem Schuss Sojasoße verfeinern und mit Deckel weiter köcheln lassen, bis die Kartoffeln weich sind.",
-      "Nach der Garzeit anrichten und mit geschnittenem Schnittlauch garnieren. Die Brühe noch etwas eindicken lassen und zu den Kartoffeln servieren.",
+      "Backofen auf 230 C (Umluft) vorheizen.",
+      "Möhren schälen und (wenn gewöhnliche Möhren) in Stifte Vierteln.",
+      "In einer großen Schüssel Honig, wahlweise Harissapaste, zerlassene Butter, Öl und etwas Salz verrühren und mit den Möhren vermischen.",
+      "Möhren auf einem Blech verteilen und 12-14 Minuten im Ofen rösten, bis sie zu bräunen beginnen. Sie sollten nicht zu dicht nebeneinander liegen."
+      "Zum Servieren die Möhrchen mit den Granatapfelkernen, grob gehackten Korianderblättern und etwas Zitronensaft mischen und servieren.
     ]
   },    
    {
-    title: "eingelegte Oliven",
-    category: "Beilagen",
-    badge: "Quick",
-    image: "images/eingelegte_Oliven.jpeg",
-    time: "10 Min",
+    title: "eSüs-salziger Cheesecake mit Kirschen",
+    category: "Dessert",
+    badge: "Signature",
+    image: "images/Ottolenghi_Cheesecake.jpeg",
+    time: "20 Min",
     portions: "6 Portionen",
     ingredients: [
-      "1 Glas kalamata Oliven",
-      "1 Glas grüne Oliven",
-      "Zitronensaft",
-      "frischer Rosmarin",
-      "frischer Thymian",
-      "1 Knoblauchzehe",
-      "50 ml Olivenöl",
-      "Chiliflocken",
-      "Pfeffer",
+      "100g Feta",
+      "300g Doppelrahmfrischkäse",
+      "155g Zucker",
+      "1 Bio-Zitrone (Abrieb)",
+      "130g Schlagsahne",
+      "100g blanchierte Haselnusskerne",
+      "30g Butter",
+      "80g gemahlene Mandeln",
+      "1 EL schwarzer Sesam (oder weiß)
+      "300g gefrohrene Kirschen",
+      "2 Sternanis",
+      "1 Bio-Orrange (3 Streifen Schale)",
       "Salz"
     ],
     steps: [
-      "Oliven mit dem Öl in ein gefäß geben und alle anderen Zutaten hinzufügen.",
+      "Feta in einer großen Schüssel so gut wie möglich zerdrücken. Frischkäse, 40g Zucker und 1 TL Abrieb der Zitronenschale hinzufügen und alles gründlich vermengen. Die Sahne dazugeben und die Mischung aufschlagen, bis sie dick und formbeständig ist. Bis zur Verwendung in den Kühlschrank stelllen.",
+      "Den Backofen auf 180 C (Umluft) vorheizen.",
+      "Für den Crumble die Haselnüsse grob hacken und mit der kalten Butter, den gemahlenen Mandeln und 25g Zucker in eine Schüssel geben und mit den Fingerspitzen so vermengen, dass eine krümelige Masse entsteht. Sesam und eine kräftige Prise Salz hinzugeben und auf einem Backblech verteilt etwa 12 Minuten im Ofen goldbraun backen.",
+      "Für das Kompott die Kirschen, 90g Zucker, Sternanis und Orangenschale in einem Topf bei mittlerer bis starker Hitze zum kochen bringen und 10-15 Minuten garen, bis die Mischung dicklich wird (dickt beim Abkühlen noch weiter ein). Im Anschluss abkühlen lassen und Sternanis und Orangenschale entfernen.",
+      "Zum Servieren einen großen Löffel der Käsecreme in einer Schüssel anrichten, das Kompott darüber löffeln und mit dem Crumble toppen. Wahlweise noch mit ein paar Tropfen Olivenöl garnieren.",
     ]
   },  
    {
