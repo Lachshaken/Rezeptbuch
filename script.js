@@ -58,7 +58,7 @@ const RECIPES = [
     ]
   },    
    {
-    title: "eSüs-salziger Cheesecake mit Kirschen",
+    title: "Süß-salziger Cheesecake mit Kirschen",
     category: "Dessert",
     badge: "Signature",
     image: "images/Ottolenghi_Cheesecake.jpeg",
