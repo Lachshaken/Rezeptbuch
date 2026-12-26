@@ -80,7 +80,7 @@ const RECIPES = [
       "Salz"
     ],
     steps: [
-      "Feta in einer großen Schüssel so gut wie möglich zerdrücken. Frischkäse, 40g Zucker und 1 TL Abrieb der Zitronenschale hinzufügen und alles gründlich vermengen. Die Sahne dazugeben und die Mischung aufschlagen, bis sie dick und formbeständig ist. Bis zur Verwendung in den Kühlschrank stelllen.",
+      "Feta in einer großen Schüssel so gut wie möglich zerdrücken. Frischkäse, 40g Zucker und 1 TL Abrieb der Zitronenschale hinzufügen und alles gründlich vermengen. Die Sahne dazugeben und die Mischung aufschlagen, bis sie dick und formbeständig ist. Bis zur Verwendung in den Kühlschrank stellen.",
       "Den Backofen auf 180 C (Umluft) vorheizen.",
       "Für den Crumble die Haselnüsse grob hacken und mit der kalten Butter, den gemahlenen Mandeln und 25g Zucker in eine Schüssel geben und mit den Fingerspitzen so vermengen, dass eine krümelige Masse entsteht. Sesam und eine kräftige Prise Salz hinzugeben und auf einem Backblech verteilt etwa 12 Minuten im Ofen goldbraun backen.",
       "Für das Kompott die Kirschen, 90g Zucker, Sternanis und Orangenschale in einem Topf bei mittlerer bis starker Hitze zum kochen bringen und 10-15 Minuten garen, bis die Mischung dicklich wird (dickt beim Abkühlen noch weiter ein). Im Anschluss abkühlen lassen und Sternanis und Orangenschale entfernen.",
