@@ -89,7 +89,7 @@ const RECIPES = [
   },  
   {
     title: "Tortellini-Suppe",
-    category: "Hauptgerichte",
+    category: "Suppen",
     badge: "Meat",
     image: "images/Tortellini_Suppe.jpeg",
     time: "30 Min",
