@@ -73,7 +73,7 @@ const RECIPES = [
       "100g blanchierte Haselnusskerne",
       "30g Butter",
       "80g gemahlene Mandeln",
-      "1 EL schwarzer Sesam (oder weiß)
+      "1 EL schwarzer Sesam (oder weiß)",
       "300g gefrohrene Kirschen",
       "2 Sternanis",
       "1 Bio-Orrange (3 Streifen Schale)",
@@ -85,6 +85,38 @@ const RECIPES = [
       "Für den Crumble die Haselnüsse grob hacken und mit der kalten Butter, den gemahlenen Mandeln und 25g Zucker in eine Schüssel geben und mit den Fingerspitzen so vermengen, dass eine krümelige Masse entsteht. Sesam und eine kräftige Prise Salz hinzugeben und auf einem Backblech verteilt etwa 12 Minuten im Ofen goldbraun backen.",
       "Für das Kompott die Kirschen, 90g Zucker, Sternanis und Orangenschale in einem Topf bei mittlerer bis starker Hitze zum kochen bringen und 10-15 Minuten garen, bis die Mischung dicklich wird (dickt beim Abkühlen noch weiter ein). Im Anschluss abkühlen lassen und Sternanis und Orangenschale entfernen.",
       "Zum Servieren einen großen Löffel der Käsecreme in einer Schüssel anrichten, das Kompott darüber löffeln und mit dem Crumble toppen. Wahlweise noch mit ein paar Tropfen Olivenöl garnieren.",
+    ]
+  },  
+  {
+    title: "Tortellini-Suppe",
+    category: "Hauptgerichte",
+    badge: "Meat",
+    image: "images/Tortellini_Suppe.jpeg",
+    time: "30 Min",
+    portions: "4 Portionen",
+    ingredients: [
+      "1 große Packung Käse-Torttelini",
+      "400g Hackfleisch",
+      "1/2 Selleri",
+      "3 Möhren",
+      "1 Zwiebel",
+      "1L Brühe",
+      "Tomatenpaste",
+      "200ml Kochsahne",
+      "200g frischer Spinat",
+      "etwas Mehl",
+      "etwas Parmesan",
+      "Pfeffer",
+      "Salz"
+    ],
+    steps: [
+      "Zwiebel würfeln, Karotten schälen und in Halbmonde schneiden, Selleri kleinschneiden. Spinatblätter waschen.",
+      "Zwiebel in einer großen Pfanne kurz anbraten bevor das Hackfleich hinzugefügt wird. Mit Pfeffer und Salz würzen.",
+      "Wenn das Fleisch fast komplett braun ist die Katorren und den Selleri hinzufügen und etwa 5 weitere Minuten braten. Etwas Tomatenpaste untermischen.",
+      "Im Anschluss etwas Mehl hinzufügen und alles etwa 1 Minute umrühren, damit es eindickt.",
+      "Brühe hinzugeben, kurz aufkochen lassen und das ganze dann etwa 15 Minuten bei reduzierter Hitze köcheln lassen.",
+      "Kochsahne, Tortellini und Spinat unterheben und weitere 3 Minuten kochen.",
+      "Auf Teller anrichten und mit etwas geriebenen Parmesan bestreuen.",
     ]
   },  
    {
