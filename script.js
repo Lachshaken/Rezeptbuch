@@ -53,8 +53,8 @@ const RECIPES = [
       "Backofen auf 230 C (Umluft) vorheizen.",
       "Möhren schälen und (wenn gewöhnliche Möhren) in Stifte Vierteln.",
       "In einer großen Schüssel Honig, wahlweise Harissapaste, zerlassene Butter, Öl und etwas Salz verrühren und mit den Möhren vermischen.",
-      "Möhren auf einem Blech verteilen und 12-14 Minuten im Ofen rösten, bis sie zu bräunen beginnen. Sie sollten nicht zu dicht nebeneinander liegen."
-      "Zum Servieren die Möhrchen mit den Granatapfelkernen, grob gehackten Korianderblättern und etwas Zitronensaft mischen und servieren.
+      "Möhren auf einem Blech verteilen und 12-14 Minuten im Ofen rösten, bis sie zu bräunen beginnen. Sie sollten nicht zu dicht nebeneinander liegen.",
+      "Zum Servieren die Möhrchen mit den Granatapfelkernen, grob gehackten Korianderblättern und etwas Zitronensaft mischen und servieren.",
     ]
   },    
    {
